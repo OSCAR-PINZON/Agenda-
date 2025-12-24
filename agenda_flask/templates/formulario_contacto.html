@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block contenido %}
+<form method="post">
+<input name="nombre" value="{{ contacto.nombre if contacto }}">
+<input name="correo" value="{{ contacto.correo if contacto }}">
+<input name="telefono" value="{{ contacto.telefono if contacto }}">
+<textarea name="detalle">{{ contacto.detalle if contacto }}</textarea>
+<button>Guardar</button>
+</form>
+{% endblock %}

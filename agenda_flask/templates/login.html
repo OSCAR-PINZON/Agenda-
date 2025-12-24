@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block contenido %}
+<form method="post">
+<input name="correo" placeholder="Correo" required>
+<input type="password" name="contrasena" placeholder="Contraseña" required>
+<button>Ingresar</button>
+</form>
+<a href="/registro">Crear cuenta</a>
+{% endblock %}

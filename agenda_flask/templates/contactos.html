@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block contenido %}
+<p>Bienvenido {{ session.usuario_nombre }}</p>
+<a href="/contactos/nuevo">➕ Nuevo</a>
+<a href="/logout">Salir</a>
+<table>
+{% for c in contactos %}
+<tr>
+<td>{{ c.nombre }}</td>
+<td>{{ c.telefono }}</td>
+<td>
+<a href="/contactos/editar/{{ c.id }}">✏️</a>
+<a href="/contactos/eliminar/{{ c.id }}">❌</a>
+</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}
